@@ -2,6 +2,40 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-29)
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`0d41b99`](https://github.com/stdlib-js/stdlib/commit/0d41b9947ffca5918c445b33cc7857d491f63f31) - **bench:** split float32 and float64 ndarray assertion benchmarks by result [(#17977)](https://github.com/stdlib-js/stdlib/pull/17977) _(by harshitazzz)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   harshitazzz
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.2.3">
 
 ## 0.2.3 (2026-02-08)
